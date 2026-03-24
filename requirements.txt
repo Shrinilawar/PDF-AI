@@ -1,0 +1,10 @@
+pymupdf==1.23.7
+pdfplumber==0.10.3
+Pillow==10.0.1
+transformers==4.40.0
+sentence-transformers==2.6.1
+faiss-cpu==1.7.4
+accelerate==0.29.3
+unsloth
+gradio
+uvicorn==0.20.0
